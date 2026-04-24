@@ -458,7 +458,7 @@ async function runCheck() {
 
   await sleep(400);
   vb.querySelector("h3").textContent = "EMDAP Adequacy Verdict";
-  vb.querySelector("p").innerHTML    = "The model satisfies the internal consistency requirement of the EMDAP argumentation framework (Athe et al., 2024, NED 428:113526). The PIRT is validated as a reliable guide for prioritising V&V effort — phenomena ranked High uniformly drive the largest quantitative uncertainty in the figure of merit. <em>The parameters that matter most for the safety answer are precisely the ones we understand least, which is the finding that motivates regulatory-grade R&D investment in f_D and f_S characterisation.</em>";
+  vb.querySelector("p").innerHTML    = "The model satisfies the internal consistency requirement of the EMDAP argumentation framework (Athe et al., 2024, NED 428:113526). The PIRT is validated as a reliable guide for prioritising V&V effort — phenomena ranked High uniformly drive the largest quantitative uncertainty in the figure of merit. <em>The parameters that matter most for the safety answer are precisely the ones we understand least, which is the finding that motivates regulatory-grade R&D investment in f_D and f_S characterisation.</em> <strong>Scope note:</strong> this check addresses parameter-level consistency within a single-species, lumped-compartment model; structural limitations beyond its reach — multi-species model-form error, spatial heterogeneity, and transferability to modern PBR designs (HTR-PM, Xe-100) — are characterised in Section 9 of the companion report.";
   vb.classList.add("show");
 
   btn.textContent = "✓ Complete — Click to Re-run";
